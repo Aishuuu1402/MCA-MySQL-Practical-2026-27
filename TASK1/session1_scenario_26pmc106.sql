@@ -1,8 +1,6 @@
 -- ============================================================
 -- CityCare Hospital Database
--- File: Session1_Scenario_RegisterNumber.sql
--- Replace "RegisterNumber" in the filename with your own
--- registration number before submission.
+-- Aishwarya 26pmc106
 --
 -- Compatibility: MySQL 8.0.16+ (enforces CHECK constraints)
 -- ============================================================
